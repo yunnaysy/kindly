@@ -12,9 +12,9 @@ The gate is a set of **fixed, deterministic contract rules**, not an AI model. T
 |---|---|---|---|
 | ![Welcome: floating 3D objects, big title, black pill Connect](docs/screenshots/v3-mobile-welcome.png) | ![Home: greeting, allowance card with the 3D shield, colour carousel](docs/screenshots/v3-mobile-home.png) | ![Review: strong confirmation before signing](docs/screenshots/v3-mobile-review-confirm.png) | ![Desktop welcome](docs/screenshots/v3-desktop-welcome.png) |
 
-**Demo video (1:56):** [![Kindly demo video poster: click to play](docs/video/kindly-demo-poster.png)](docs/video/kindly-demo.mp4)
+**Demo video (2:22):** [![Kindly demo video poster: click to play](docs/video/kindly-demo-poster.png)](docs/video/kindly-demo.mp4)
 
-[docs/video/kindly-demo.mp4](docs/video/kindly-demo.mp4) (1:56, 13 MB). English voiceover (edge-tts neural voice), burned-in captions and a music bed. The app screens were captured from the live site ([kindly-lemon.vercel.app](https://kindly-lemon.vercel.app)) in Demo Mode, a labelled replay of a recorded run on QDay Aevum Testnet (chain 44005); the proof scene lists the PAY, HOLD, REJECT and APPROVE transactions from [`deployments/judge-44005.json`](deployments/judge-44005.json).
+[docs/video/kindly-demo.mp4](docs/video/kindly-demo.mp4) (2:22, 14 MB, 1920x1080). English voiceover (edge-tts neural voice), burned-in captions ([docs/video/kindly-demo.srt](docs/video/kindly-demo.srt)) and a music bed. The app screens were captured from the live site ([kindly-lemon.vercel.app](https://kindly-lemon.vercel.app)) in Demo Mode, a labelled replay of a recorded run on QDay Aevum Testnet (chain 44005); the proof scene lists the PAY, HOLD, REJECT and APPROVE transactions from [`deployments/judge-44005.json`](deployments/judge-44005.json).
 
 Design system: [docs/DESIGN_NOTES.md](docs/DESIGN_NOTES.md) · Security, custody & privacy: [docs/SECURITY.md](docs/SECURITY.md) · Pitch: [docs/PITCH.md](docs/PITCH.md)
 
@@ -130,6 +130,8 @@ Duplicates are tracked per *(payer, merchant, invoice number)*. A merchant can r
 | **Kindly** | [`0x944e66ba2642a2e83453e62bb48906f22eecb1b3`](https://explorer-test.qday.info/address/0x944e66ba2642a2e83453e62bb48906f22eecb1b3) | [`0x760d8c89…`](https://explorer-test.qday.info/tx/0x760d8c89a19afa97b4062a23bc928a02d087f1e29154ba0db6749c2d8ba5efb6) |
 | **PayeeRegistry** | [`0xff6ce066fa19b68bd3150b8a2f0eff477fad2679`](https://explorer-test.qday.info/address/0xff6ce066fa19b68bd3150b8a2f0eff477fad2679) | [`0x0c88ed18…`](https://explorer-test.qday.info/tx/0x0c88ed18075ae3c194d94a4dcd40291d49be77f5933211e6dea38abb9c7a2107) |
 | tUSD8 (official test stablecoin, 6 decimals) | [`0x456569838f1d43009A91ebA4263147Afd7233483`](https://explorer-test.qday.info/address/0x456569838f1d43009A91ebA4263147Afd7233483) | n/a |
+
+Both contracts are **source-verified on the Aevum explorer** (Blockscout, "Contract Source Code Verified (Exact Match)"): open the address links above and select the *Contract* tab. Deployed 2026-11-18 (UTC), verified 2026-12-08.
 
 Deployer/operator `0xD7d365901a2267B860e54E1DfBD3deAd39D39858`, deploy block 3499952. Earlier deployments under previous working names are listed, marked superseded, in [deployments/HISTORY.md](deployments/HISTORY.md).
 

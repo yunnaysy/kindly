@@ -1,0 +1,135 @@
+1
+00:00:00,500 --> 00:00:04,949
+Your AI agent just paid for a $24.99 coffee.
+
+2
+00:00:06,499 --> 00:00:10,807
+What happens when the next invoice suddenly jumps to $149?
+
+3
+00:00:12,207 --> 00:00:16,935
+Giving an AI agent permission to pay shouldn't mean unlimited freedom.
+
+4
+00:00:16,935 --> 00:00:20,920
+Kindly puts a Safety Gate between your agent and the chain:
+
+5
+00:00:20,920 --> 00:00:25,943
+fixed, deterministic contract rules that return PAY, HOLD or REJECT.
+
+6
+00:00:25,963 --> 00:00:28,104
+Your agent gets a bounded allowance.
+
+7
+00:00:28,104 --> 00:00:31,255
+Funds remain in your wallet; they're never deposited.
+
+8
+00:00:32,555 --> 00:00:36,871
+This is Kindly, live on the QDay Aevum testnet. No sign-up.
+
+9
+00:00:36,871 --> 00:00:41,333
+Demo Mode replays a real recorded run, with no wallet needed.
+
+10
+00:00:42,933 --> 00:00:47,087
+The agent's rules: at most $200 per payment,
+
+11
+00:00:47,087 --> 00:00:51,618
+a $500 budget, and a usual payment of about $25.
+
+12
+00:00:51,618 --> 00:00:55,772
+A normal $24.99 coffee shop invoice arrives.
+
+13
+00:00:55,772 --> 00:01:01,342
+It's within every rule, so the gate returns PAY. Instantly.
+
+14
+00:01:02,742 --> 00:01:05,531
+Now the same coffee shop sends $149.
+
+15
+00:01:05,531 --> 00:01:10,800
+That's under the cap, so a plain spending limit would simply pay it.
+
+16
+00:01:10,800 --> 00:01:14,829
+But it's 6× the usual amount, and holds start at 3×.
+
+17
+00:01:14,829 --> 00:01:17,541
+Kindly returns HOLD: AmountAnomaly.
+
+18
+00:01:17,541 --> 00:01:21,260
+Your agent cannot proceed without your decision.
+
+19
+00:01:22,960 --> 00:01:24,248
+You stay in charge.
+
+20
+00:01:24,248 --> 00:01:26,011
+Reject, and nothing moves.
+
+21
+00:01:26,011 --> 00:01:28,249
+Approve, and the payment settles,
+
+22
+00:01:28,249 --> 00:01:30,758
+and your remaining allowance updates.
+
+23
+00:01:32,758 --> 00:01:36,070
+Kindly also blocks the mistakes agents repeat.
+
+24
+00:01:36,070 --> 00:01:41,274
+If the same invoice comes back, the gate returns REJECT: Duplicate.
+
+25
+00:01:41,294 --> 00:01:44,515
+If a payment link names a look-alike merchant,
+
+26
+00:01:44,515 --> 00:01:46,825
+Confirmation of Payee catches it.
+
+27
+00:01:46,825 --> 00:01:48,926
+And one tap freezes the agent.
+
+28
+00:01:50,526 --> 00:01:58,036
+Every step is a verifiable transaction on QDay Aevum Testnet, chain 44005:
+
+29
+00:01:58,036 --> 00:02:04,097
+the payment, the holds, the rejection and the approval.
+
+30
+00:02:04,117 --> 00:02:07,342
+Both contracts, Kindly and the Payee Registry,
+
+31
+00:02:07,342 --> 00:02:10,567
+are now source-verified on the Aevum explorer,
+
+32
+00:02:10,567 --> 00:02:13,021
+so anyone can read the exact rules.
+
+33
+00:02:15,221 --> 00:02:17,732
+Kindly. Let AI handle payments.
+
+34
+00:02:17,732 --> 00:02:20,162
+Keep control of the decisions.
